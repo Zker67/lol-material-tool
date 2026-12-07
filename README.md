@@ -40,7 +40,7 @@
 
 | 层 | 技术 |
 |---|---|
-| 桌面容器 | [MyGo](https://mygo.egoist.dev/) 0.6(系统 WebView2,无边框窗口 + 自绘标题栏) |
+| 桌面容器 | [MyGo](https://mygo.egoist.dev/) 1.0.0-beta.4(系统 WebView2,无边框窗口 + 自绘标题栏) |
 | 前端 | React 19 · TypeScript 7 · Vite 8 · Tailwind CSS 4 · shadcn/ui · lucide-react |
 | 前端数据 | TanStack Query(请求缓存)· TanStack Virtual(大网格)· Zustand(界面状态) |
 | 后端 | Go 1.27 标准库:`net/http`(流式下载)· `compress/gzip` + `archive/tar`(解压)· `encoding/json` |

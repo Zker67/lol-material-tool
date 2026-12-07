@@ -15,7 +15,7 @@
 | 包管理 | Bun | MyGo Web 模板的默认工具链;`mygo-cli` 也可经 Node 运行,但统一用 Bun |
 | 前端 | React 19 / TS 7 / Vite 8 / Tailwind 4 | Tailwind 用官方 `@tailwindcss/upgrade` 迁移,接入 `@tailwindcss/vite`;v3 默认边框色的兼容规则保留在 `src/index.css` |
 
-风险:MyGo 仍是 0.x,升级前读 Releases;Go 模块与 `mygo-cli` / `mygo-runtime` 版本须一致(当前均为 0.6.4)。
+风险:MyGo 尚未发布 1.0 正式版,升级前读 Releases;Go 模块与 `mygo-cli` / `mygo-runtime` 版本须一致(当前均为 1.0.0-beta.4)。
 
 ## 2. 接口对照
 
